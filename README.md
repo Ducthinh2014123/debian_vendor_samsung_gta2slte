@@ -27,3 +27,7 @@ chmod +x scripts/extract-firmware.sh
 - `0x02` → **Ubuntu 24.04** (`recovery` → `lk2nd` → `extlinux.conf` on `cache`)
   - `sudo to-server` → **Ubuntu 24.04 Server** (`mmcblk1p3`, `LABEL=server-root`)
   - `sudo to-desktop` → **Ubuntu 24.04 Desktop** (`mmcblk1p2`, `LABEL=ubuntu-root`)
+
+```bash
+I'm too lazy to rewrite -)
+```
