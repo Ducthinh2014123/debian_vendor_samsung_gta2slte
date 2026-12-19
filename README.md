@@ -1,6 +1,6 @@
-# Ubuntu 24.04 Server Device Support & Tools — Samsung SM-T385 (`gta2slte`)
+# Debian 13/12 Device Support & Tools — Samsung SM-T385 (`gta2slte`)
 
-Companion repository for [`ubuntu_kernel_samsung_msm8937`](https://github.com/Ducthinh2014123/ubuntu_kernel_samsung_msm8937) (`ubuntu-24.04-server` branch).
+Companion repository for [`debian_kernel_samsung_msm8937`](https://github.com/Ducthinh2014123/debian_kernel_samsung_msm8937) (`debian-13` / `debian-12-gnome` / `debian-13-server`).
 
 Contains open-source helper configs, firmware extraction script, triple-boot switchers, and the 1-tap Android dual-boot switcher app — **no proprietary firmware blobs are distributed here**.
 
